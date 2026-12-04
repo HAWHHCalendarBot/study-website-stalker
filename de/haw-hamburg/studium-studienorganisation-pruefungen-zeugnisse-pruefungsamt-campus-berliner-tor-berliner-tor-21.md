@@ -53,8 +53,17 @@ Berliner Tor 21
 Raum F136
 20099 Hamburg
 
-|**Sprechzeiten während des Wintersemesters 2026/2027:**<br/><br/>**Persönliche Sprechzeiten\*:**<br/><br/>Mittwoch 11:30 - 13:00 Uhr <br/><br/>Donnerstag 11:00 - 12:30 Uhr<br/><br/>**Telefonische Sprechzeiten (040-21904-22330):**<br/><br/> Dienstag 10:00 - 11:30 Uhr|
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+**Sprechzeiten während des Wintersemesters 2026/2027:**
+
+**Persönliche Sprechzeiten\*:**
+
+Mittwoch 11:30 - 13:00 Uhr
+
+Donnerstag 11:00 - 12:30 Uhr
+
+**Telefonische Sprechzeiten (040-21904-22330):**
+
+ Dienstag 10:00 - 11:30 Uhr
 
 \*An beiden Tagen könnt ihr zusätzliche Zeitslots zwischen **14:00 und 15:30 Uhr** für die Abgabe von Abschlussarbeiten oder die Abholung von Zeugnissen über unser Buchungstool buchen.
 
