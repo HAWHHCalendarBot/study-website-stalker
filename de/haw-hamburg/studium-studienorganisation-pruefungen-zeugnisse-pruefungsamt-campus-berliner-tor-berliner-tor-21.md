@@ -55,7 +55,7 @@ Raum F136
 
 **Sprechzeiten während des Wintersemesters 2026/2027:**
 
-**Persönliche Sprechzeiten\*:**
+**Persönliche Sprechzeiten:**
 
 Mittwoch 11:30 - 13:00 Uhr
 
@@ -65,7 +65,9 @@ Donnerstag 11:00 - 12:30 Uhr
 
  Dienstag 10:00 - 11:30 Uhr
 
-\*An beiden Tagen könnt ihr zusätzliche Zeitslots zwischen **14:00 und 15:30 Uhr** für die Abgabe von Abschlussarbeiten oder die Abholung von Zeugnissen über unser Buchungstool buchen.
+**Bitte beachten:** Am **Mi, 23.12.2026** findet keine persönliche Sprechstunde statt.
+
+Am **Mo, 21.12.26, Di, 22.12.26, Mi, 23.12.26** und **Mo, 04.01.27** sind wir in der Zeit von **10:00 - 12:00 Uhr** für die **Abgabe von Abschlussarbeiten** und die **Abholung von Zeugnissen** für euch da.
 
 Zusätzlich könnt ihr für die Abgabe von Abschlussarbeiten oder die Abholung von Zeugnissen auch.[einen Termin in unserem Buchungstool](https://outlook.office365.com/book/fsb_tihawhamburgde@haw-hamburg.de/)buchen. Sollte zu eurem Abgabedatum der Abschlussarbeit kein Termin mehr frei sein (und keine persönliche Sprechstunde sein), kontaktiert uns für einen Termin bitte per E-Mail.
 
@@ -75,4 +77,4 @@ Zusätzlich könnt ihr für die Abgabe von Abschlussarbeiten oder die Abholung v
 
 Wir sind auch unter der folgenden E-Mail-Adresse erreichbar: pruefungsamt-berlinertor-sp3 (at) haw-hamburg (dot) de
 
- Webredaktion Prüfungsamt Campus Berliner Tor / Letzte Änderung 03.12.2026
+ Webredaktion Prüfungsamt Campus Berliner Tor / Letzte Änderung 09.12.2026
