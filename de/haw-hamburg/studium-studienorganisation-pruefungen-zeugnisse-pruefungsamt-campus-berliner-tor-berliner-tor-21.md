@@ -79,4 +79,4 @@ Zusätzlich könnt ihr für die Abgabe von Abschlussarbeiten oder die Abholung v
 
 Wir sind auch unter der folgenden E-Mail-Adresse erreichbar: pruefungsamt-berlinertor-sp3 (at) haw-hamburg (dot) de
 
- Webredaktion Prüfungsamt Campus Berliner Tor / Letzte Änderung 11.12.2026
+ Webredaktion Prüfungsamt Campus Berliner Tor / Letzte Änderung 21.12.2026
